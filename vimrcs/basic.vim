@@ -215,10 +215,10 @@ map <C-space> ?
 map <silent> <leader><cr> :noh<cr>
 
 " Smart way to move between windows
-map <C-j> <C-W>j
-map <C-k> <C-W>k
+map <C-j> <C-W>n
+map <C-k> <C-W>e
 map <C-h> <C-W>h
-map <C-l> <C-W>l
+map <C-l> <C-W>i
 
 " Close the current buffer
 map <leader>bd :Bclose<cr>:tabclose<cr>gT
@@ -384,3 +384,5 @@ function! VisualSelection(direction, extra_filter) range
     let @/ = l:pattern
     let @" = l:saved_reg
 endfunction
+
+source ~/.vim_runtime/my_configs.vim
